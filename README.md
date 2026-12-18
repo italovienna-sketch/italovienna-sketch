@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.gif" width="100%" alt="Ítalo Viana — Mecânica Industrial, IA Aplicada e Gêmeos Digitais 3D" />
+  <img src="./assets/hero-banner.gif" width="100%" alt="Ítalo Viana — Mecânica Industrial, IA Aplicada e Gêmeos Digitais 3D (com homenagens em pixel art ao fundo)" />
 </p>
 
 <p align="center">
