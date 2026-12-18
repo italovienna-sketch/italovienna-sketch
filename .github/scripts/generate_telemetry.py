@@ -91,11 +91,25 @@ def main():
       <animate attributeName="width" from="0" to="{fill_w}" dur="1.1s" begin="{idx * 0.12:.2f}s" fill="freeze"/>
     </rect>''')
 
+    # Count total commits across public repos (fallback gracefully if API rate-limits)
+    total_commits = 0
+    total_kb = 0
+    for r in pub_repos:
+        total_kb += int(r.get("size", 0))
+        try:
+            # Query commits per repo using per_page=1 + Link header count fallback via contributors
+            contribs = gh_get(f"https://api.github.com/repos/{USERNAME}/{r['name']}/contributors?per_page=10&anon=0")
+            if isinstance(contribs, list):
+                total_commits += sum(c.get("contributions", 0) for c in contribs)
+        except Exception:
+            pass
+
+    total_mb = total_kb / 1024.0
     kpis = [
         ("REPOS PÚBLICOS", str(public_repo_count), "#00d4ff"),
-        ("ESTRELAS", str(total_stars), "#fbbf24"),
-        ("SEGUIDORES", str(followers), "#34d399"),
+        ("COMMITS PÚBLICOS", str(total_commits) if total_commits > 0 else "LIVE", "#34d399"),
         ("LINGUAGENS", str(len(lang_bytes)), "#38bdf8"),
+        ("CÓDIGO / ASSETS", f"{total_mb:.1f} MB", "#fbbf24"),
     ]
     kpis_svg = []
     for i, (label, val, col) in enumerate(kpis):
