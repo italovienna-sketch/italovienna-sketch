@@ -59,7 +59,11 @@
 </p>
 
 <p align="center">
-  <a href="https://italovienna-sketch.github.io/arcade/">
+  <a href="https://italovienna-sketch.github.io/arcade/?tab=youtube">
+    <img src="https://img.shields.io/badge/▶%20NOW%20VIBING-MF%20DOOM%20%C2%B7%20RAPP%20SNITCH%20KNISHES-ef4444?style=flat-square&labelColor=09101b&logo=youtube&logoColor=ef4444" alt="Ouvir MF DOOM no Arcade" />
+  </a>
+  &nbsp;
+  <a href="https://italovienna-sketch.github.io/arcade/?tab=spotify">
     <img src="https://img.shields.io/badge/🎧%20SPOTIFY%20EMBED-TOCAR%20NO%20ARCADE-1DB954?style=flat-square&labelColor=09101b&logo=spotify&logoColor=1DB954" alt="Tocar Spotify no Arcade" />
   </a>
   &nbsp;
