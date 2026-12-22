@@ -50,9 +50,6 @@ BANNED_PATTERNS = [
 ]
 
 ASSET_SIZE_LIMITS = {
-    "assets/hero-doom-dark.webp": 2_000_000,
-    "assets/hero-doom-light.webp": 2_000_000,
-    "assets/arcade-strip-green.webp": 1_500_000,
     "assets/banner-title-dark.svg": 8_000,
     "assets/banner-title-light.svg": 8_000,
 }
@@ -352,7 +349,6 @@ def main() -> None:
                 context.close()
 
                 missing_rendered = [u for u in REQUIRED_URLS if u not in metrics["links"]]
-                expected_hero = f"hero-doom-{scheme}.webp"
                 expected_title = f"banner-title-{scheme}.svg"
                 loaded_names = [im["currentSrc"] for im in metrics["imgs"]]
 
@@ -365,9 +361,7 @@ def main() -> None:
                     "hasHorizontalOverflow": metrics["hasHorizontalOverflow"],
                     "elementOverflows": metrics["elementOverflows"],
                     "allImagesLoaded": all(im["complete"] and im["naturalWidth"] > 0 for im in metrics["imgs"]),
-                    "heroMatchedScheme": expected_hero in loaded_names,
                     "titleMatchedScheme": expected_title in loaded_names,
-                    "arcadeLoaded": "arcade-strip-green.webp" in loaded_names,
                     "loadedImages": metrics["imgs"],
                     "missingRenderedUrls": missing_rendered,
                     "consoleErrors": console_errors,
@@ -377,8 +371,7 @@ def main() -> None:
                 print(
                     f"[QA] {filename}: scrollW={entry['scrollWidth']}/{entry['innerWidth']}, "
                     f"overflow={entry['hasHorizontalOverflow']}, imgsOK={entry['allImagesLoaded']}, "
-                    f"hero={expected_hero in loaded_names}, title={expected_title in loaded_names}, "
-                    f"arcade={entry['arcadeLoaded']}, errs={len(console_errors)}"
+                    f"title={expected_title in loaded_names}, errs={len(console_errors)}"
                 )
             browser.close()
     finally:
@@ -398,9 +391,7 @@ def main() -> None:
             (not c["hasHorizontalOverflow"])
             and (not c["elementOverflows"])
             and c["allImagesLoaded"]
-            and c["heroMatchedScheme"]
             and c["titleMatchedScheme"]
-            and c["arcadeLoaded"]
             and (not c["missingRenderedUrls"])
             and (not c["consoleErrors"])
             for c in captures

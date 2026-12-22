@@ -1,10 +1,4 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-doom-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-doom-light.webp" />
-  <img src="./assets/hero-doom-dark.png" width="100%" alt="Retrato editorial minimalista em estúdio de um engenheiro industrial com capuz verde-floresta fosco e máscara de titânio escovado inspecionando uma válvula hidráulica de aço inox sob feixe óptico verde-esmeralda" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-title-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-title-light.svg" />
   <img src="./assets/banner-title-dark.svg" width="100%" alt="Ítalo Viana — Mecânica Industrial e IA Aplicada · Brasília, DF · 1º Lugar no Grand Prix SENAI de Inovação" />
@@ -49,12 +43,4 @@ Atuo na fronteira entre mecânica industrial, eletromecânica (Brasal / SENAI-DF
 
 ## Lado autoral
 
-<a href="https://italovienna-sketch.github.io/arcade/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-strip-green.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-strip-green.webp" />
-    <img src="./assets/arcade-strip-green.png" width="100%" alt="Diorama em pixel art com cinco engenheiros industriais em passarela de aço escuro e iluminação verde-esmeralda, com figura encapuzada de máscara metálica ao centro" />
-  </picture>
-</a>
-
-Fora da bancada e do código de produção, mantenho o [Industrial Arcade](https://italovienna-sketch.github.io/arcade/) — um laboratório autoral em pixel art com o minigame *Glitch Run* e trilhas pensadas para programar ouvindo MF DOOM.
+Fora da bancada e do código de produção, mantenho o [Industrial Arcade](https://italovienna-sketch.github.io/arcade/) — um laboratório interativo em pixel art com o minigame *Glitch Run* e trilhas pensadas para programar ouvindo MF DOOM.
