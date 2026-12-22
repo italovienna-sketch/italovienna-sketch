@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54">
+  <defs>
+    <clipPath id="l1"><rect x="44" y="0" height="54" width="0"><animate attributeName="width" values="0;740;740;0;0" keyTimes="0;0.12;0.19;0.20;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="44" y="0" height="54" width="0"><animate attributeName="width" values="0;0;740;740;0;0" keyTimes="0;0.20;0.32;0.39;0.40;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="44" y="0" height="54" width="0"><animate attributeName="width" values="0;0;740;740;0;0" keyTimes="0;0.40;0.52;0.59;0.60;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="44" y="0" height="54" width="0"><animate attributeName="width" values="0;0;740;740;0;0" keyTimes="0;0.60;0.72;0.79;0.80;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="44" y="0" height="54" width="0"><animate attributeName="width" values="0;0;740;740;0" keyTimes="0;0.80;0.92;0.99;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="52" rx="8" fill="#09101b" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="1" y="1" width="4" height="52" rx="2" fill="#00d4ff"/>
+  <text x="20" y="34" fill="#34d399" font-family="'Courier New', Consolas, monospace" font-size="20" font-weight="700">&gt;</text>
+
+  <text x="46" y="34" clip-path="url(#l1)" fill="#e2e8f0" font-family="'Courier New', Consolas, monospace" font-size="18.5" font-weight="700">Mecânica Industrial @ Brasal | SENAI-DF  _</text>
+  <text x="46" y="34" clip-path="url(#l2)" fill="#00d4ff" font-family="'Courier New', Consolas, monospace" font-size="18.5" font-weight="700">Visão Computacional &amp; Edge AI (YOLO / ONNX)  _</text>
+  <text x="46" y="34" clip-path="url(#l3)" fill="#38bdf8" font-family="'Courier New', Consolas, monospace" font-size="18.5" font-weight="700">SCADA 4.0, Gêmeos Digitais 3D &amp; Preditiva  _</text>
+  <text x="46" y="34" clip-path="url(#l4)" fill="#34d399" font-family="'Courier New', Consolas, monospace" font-size="18.5" font-weight="700">Automação, Agentes IA, Sistemas &amp; Games  _</text>
+  <text x="46" y="34" clip-path="url(#l5)" fill="#fbbf24" font-family="'Courier New', Consolas, monospace" font-size="18.5" font-weight="700">1º Lugar — Grand Prix SENAI de Inovação  _</text>
+
+  <circle cx="870" cy="27" r="4" fill="#00d4ff">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/>
+  </circle>
+</svg>
