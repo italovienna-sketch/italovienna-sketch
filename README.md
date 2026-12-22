@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/hero-banner.gif" width="100%" alt="Ítalo Viana — Mecânica Industrial, IA Aplicada e Gêmeos Digitais 3D (com homenagens em pixel art ao fundo)" />
+  <img src="./assets/hero-banner.gif" width="100%" alt="Ítalo Viana — Mecânica Industrial, IA Aplicada e Gêmeos Digitais 3D" />
 </p>
 
 <p align="center">
-  <img src="./assets/typing-hud.svg" width="100%" alt="Terminal animado — Especialidades de Ítalo Viana" />
+  <img src="./assets/typing-hud.svg" width="100%" alt="Especialidades de Ítalo Viana" />
 </p>
 
 <p align="center">
@@ -29,32 +29,32 @@
 
 ---
 
-<!-- ESQUADRÃO PIXEL ART 100% ORIGINAL -->
+<!-- ESQUADRÃO PIXEL ART -->
 <p align="center">
-  <a href="https://italovienna-sketch.github.io/arcade/" title="Clique para abrir o esquadrão interativo com música e mini-game!">
-    <img src="./assets/squad-walk.gif" width="100%" alt="Esquadrão Pixel Art Original: Negócios, 3D & Games, Edge AI, Mecânica Industrial e Tech Lead IA" />
+  <a href="https://italovienna-sketch.github.io/arcade/" title="Abrir o Industrial Arcade">
+    <img src="./assets/squad-walk.gif" width="100%" alt="Esquadrão em pixel art: Negócios, 3D & Games, Edge AI, Mecânica Industrial e Tech Lead IA" />
   </a>
 </p>
 
 <p align="center">
-  <sub>↑ Arte 100% original — clique para abrir o <a href="https://italovienna-sketch.github.io/arcade/"><b>Industrial Arcade v2</b></a>: <b>Spotify Player</b>, <b>3 trilhas sintetizadas</b>, <b>bonecos clicáveis</b> e o mini-game <b>GLITCH RUN</b>!</sub>
+  <sub>Clica na arte pra abrir o <a href="https://italovienna-sketch.github.io/arcade/">Industrial Arcade</a> — tem player de música, trilhas próprias e o minigame <i>Glitch Run</i>.</sub>
 </p>
 
 ---
 
-### `// PERFIL_DE_ENGENHARIA`
+### Sobre mim
 
 <p align="center">
-  <img src="./assets/about-card.svg" width="100%" alt="Perfil de Engenharia Animado — Ítalo Viana" />
+  <img src="./assets/about-card.svg" width="100%" alt="Resumo de atuação — Ítalo Viana" />
 </p>
 
 ---
 
-### `// SOUND_DECK_RETRO` · Spotify &amp; Áudio Interativo
+### O que toca por aqui
 
 <p align="center">
-  <a href="https://italovienna-sketch.github.io/arcade/" title="Clique para ouvir Spotify ou Synth Live no Arcade v2!">
-    <img src="./assets/boombox-player.gif" width="76%" alt="Boombox Cyber-Industrial Animado — Clique para ouvir no Arcade Interativo" />
+  <a href="https://italovienna-sketch.github.io/arcade/" title="Ouvir no Industrial Arcade">
+    <img src="./assets/boombox-player.gif" width="76%" alt="Boombox animado com link para o Industrial Arcade" />
   </a>
 </p>
 
@@ -72,43 +72,37 @@
   </a>
 </p>
 
-<details>
-  <summary><sub>⚙️ <i>Como o card "Spotify Now Playing" ao vivo (vinilo) já está pré-configurado neste repo</i></sub></summary>
-  <br/>
-  <sub>O workflow <code>.github/workflows/spotify-vinilo.yml</code> já está pronto (zero queda de servidor externo). Basta adicionar em <b>Settings → Secrets → Actions</b>: <code>SPOTIFY_CLIENT_ID</code>, <code>SPOTIFY_CLIENT_SECRET</code> e <code>SPOTIFY_REFRESH_TOKEN</code> para ativar o card automático da sua música tocando em tempo real a cada 15 min!</sub>
-</details>
-
 ---
 
-### `// TELEMETRIA_GITHUB_AO_VIVO`
+### Atividade no GitHub
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/italovienna-sketch/italovienna-sketch/output/telemetry-dashboard.svg" width="100%" alt="Dashboard de Telemetria Real do GitHub — Atualizado via GitHub Actions" />
+  <img src="https://raw.githubusercontent.com/italovienna-sketch/italovienna-sketch/output/telemetry-dashboard.svg" width="100%" alt="Resumo de atividade no GitHub" />
 </p>
 
 ---
 
-### `// PROJETOS_PUBLICOS_EM_DESTAQUE`
+### Projetos
 
 <table>
   <tr>
     <td align="center" width="33%">
       <img src="./assets/icons/gear.png" width="54" alt="ETA 4.0 SCADA" /><br/>
       <strong>ETA 4.0 SCADA</strong><br/>
-      <sub>HMI industrial (ISA-101, ISA-18.2, ISO 10816-3), SBO &amp; First-Out</sub><br/><br/>
+      <sub>Supervisório industrial (ISA-101, ISA-18.2, ISO 10816-3) com SBO e causa-raiz First-Out</sub><br/><br/>
       <a href="https://github.com/italovienna-sketch/eta-scada-demo">Repositório</a>
     </td>
     <td align="center" width="33%">
       <img src="./assets/icons/helmet.png" width="54" alt="VisionSafe AI" /><br/>
       <strong>VisionSafe AI</strong><br/>
-      <sub>Detecção de EPIs via câmera mobile com ONNX Runtime local</sub><br/><br/>
+      <sub>Checagem de EPIs pela câmera do celular rodando local via ONNX</sub><br/><br/>
       <a href="https://visionsafe-ai-demo.netlify.app/">Demo</a> ·
       <a href="https://github.com/italovienna-sketch/visionsafe-ai">Repositório</a>
     </td>
     <td align="center" width="33%">
       <img src="./assets/icons/kpi-chart.png" width="54" alt="Maintenance Intelligence 360" /><br/>
       <strong>Maintenance 360</strong><br/>
-      <sub>Gestão visual de manutenção, ativos e telemetria em campo</sub><br/><br/>
+      <sub>Painel visual de manutenção, ativos e dados de campo</sub><br/><br/>
       <a href="https://maintenance-360-demo.netlify.app/">Demo</a> ·
       <a href="https://github.com/italovienna-sketch/maintenance-intelligence-360">Repositório</a>
     </td>
@@ -117,37 +111,37 @@
     <td align="center" width="33%">
       <img src="./assets/icons/pump.png" width="54" alt="Mecânica Lab" /><br/>
       <strong>Mecânica Lab</strong><br/>
-      <sub>Plataforma interativa com oficina 2D e simuladores 3D</sub><br/><br/>
+      <sub>Oficina 2D e simuladores 3D pra estudar mecânica industrial</sub><br/><br/>
       <a href="https://mecanica-lab-3d.netlify.app/">Demo</a> ·
       <a href="https://github.com/italovienna-sketch/mecanica-lab">Repositório</a>
     </td>
     <td align="center" width="33%">
       <img src="./assets/icons/ai-chip.png" width="54" alt="Italo AI Toolkit" /><br/>
       <strong>Italo AI Toolkit</strong><br/>
-      <sub>Minhas skills (RAG/MCP, FastAPI, LangGraph), stack &amp; templates</sub><br/><br/>
+      <sub>Skills (RAG/MCP, FastAPI, LangGraph), stack e templates que uso</sub><br/><br/>
       <a href="https://github.com/italovienna-sketch/italo-ai-toolkit">Repositório</a>
     </td>
     <td align="center" width="33%">
       <img src="./assets/icons/gamepad.png" width="54" alt="Industrial Arcade v2" /><br/>
       <strong>Industrial Arcade v2</strong><br/>
-      <sub>Boombox Web Audio, Spotify Embed &amp; mini-game GLITCH RUN</sub><br/><br/>
-      <a href="https://italovienna-sketch.github.io/arcade/">Jogar &amp; Ouvir</a>
+      <sub>Player com Web Audio, Spotify e o minigame Glitch Run</sub><br/><br/>
+      <a href="https://italovienna-sketch.github.io/arcade/">Jogar e ouvir</a>
     </td>
   </tr>
 </table>
 
 ---
 
-### `// SKILLS_FERRAMENTAS_&_STACK`
+### Ferramentas e stack
 
 <p align="center">
   <img src="./assets/icons/ai-chip.png" width="42" title="IA Aplicada" alt="IA Aplicada" />&nbsp;&nbsp;&nbsp;
   <img src="./assets/icons/gear.png" width="42" title="Mecânica Industrial" alt="Mecânica Industrial" />&nbsp;&nbsp;&nbsp;
   <img src="./assets/icons/drone.png" width="42" title="Visão Computacional" alt="Visão Computacional" />&nbsp;&nbsp;&nbsp;
   <img src="./assets/icons/cube-3d.png" width="42" title="Gêmeos Digitais 3D" alt="Gêmeos Digitais 3D" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/icons/gamepad.png" width="42" title="Games & Treinamento Interativo" alt="Games" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/icons/kpi-chart.png" width="42" title="Negócios & Sistemas" alt="Negócios" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/icons/pump.png" width="42" title="Bombas & Sistemas Hidráulicos" alt="Bombas" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/icons/gamepad.png" width="42" title="Games e Treinamento Interativo" alt="Games" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/icons/kpi-chart.png" width="42" title="Negócios e Sistemas" alt="Negócios" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/icons/pump.png" width="42" title="Bombas e Sistemas Hidráulicos" alt="Bombas" />&nbsp;&nbsp;&nbsp;
   <img src="./assets/icons/helmet.png" width="42" title="Segurança Industrial / EPI" alt="EPI" />
 </p>
 
@@ -158,32 +152,32 @@
 </p>
 
 <details>
-  <summary><b>🧠 Ver arquitetura completa de Agentes IA, CAD/3D &amp; MCPs que uso</b></summary>
+  <summary><b>Ver ferramentas de IA, CAD/3D e automação que uso no dia a dia</b></summary>
   <br/>
 
-  - **Regra das 3 Camadas (Economia de Tokens):** `Graphify` (grafo de conhecimento primeiro) → `Obsidian` (segundo cérebro) → `Context7` + `Serena` (docs vivos e edição simbólica).
-  - **CAD / 3D / Simulação:** Autodesk Fusion, AutoCAD, Onshape, Blender LTS, Unity 6, Three.js / R3F.
-  - **IA &amp; Backend:** PyTorch, YOLO, ONNX Runtime, FastAPI, Qdrant (RAG híbrido), LangGraph, FastMCP, Google Colab Pro (L4/A100).
-  - **Games &amp; Vídeo Programático:** Unity 6 (C#), Roblox Studio (`Luau --!strict`, Rojo), Remotion, HyperFrames, WhisperX.
-  - **Playbook público completo:** [`italovienna-sketch/italo-ai-toolkit`](https://github.com/italovienna-sketch/italo-ai-toolkit) (skills, `.graphifyignore` e `HANDOFF.template.md`).
+  - **Fluxo com IA:** `Graphify` (mapa do código) → `Obsidian` (anotações) → `Context7` + `Serena` (docs e edição).
+  - **CAD, 3D e simulação:** Autodesk Fusion, AutoCAD, Onshape, Blender LTS, Unity 6, Three.js / R3F.
+  - **IA e backend:** PyTorch, YOLO, ONNX Runtime, FastAPI, Qdrant (RAG), LangGraph, FastMCP, Google Colab (L4/A100).
+  - **Games e vídeo:** Unity 6 (C#), Roblox Studio (`Luau --!strict`, Rojo), Remotion, HyperFrames, WhisperX.
+  - **Tudo organizado em:** [`italovienna-sketch/italo-ai-toolkit`](https://github.com/italovienna-sketch/italo-ai-toolkit) (skills, `.graphifyignore` e `HANDOFF.template.md`).
 </details>
 
 ---
 
-### `// CONTRIBUICOES_ARCADE`
+### Contribuições
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/italovienna-sketch/italovienna-sketch/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/italovienna-sketch/italovienna-sketch/output/github-snake-dark.svg" />
-    <img alt="Cyber Snake devorando contribuições do GitHub" src="https://raw.githubusercontent.com/italovienna-sketch/italovienna-sketch/output/github-snake-dark.svg" />
+    <img alt="Gráfico de contribuições no GitHub" src="https://raw.githubusercontent.com/italovienna-sketch/italovienna-sketch/output/github-snake-dark.svg" />
   </picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="./assets/quote-banner.svg" width="100%" alt="Engenharia de Precisão unida à Inteligência Artificial Aplicada" />
+  <img src="./assets/quote-banner.svg" width="100%" alt="Mecânica industrial e IA aplicada" />
 </p>
 
 <p align="center">

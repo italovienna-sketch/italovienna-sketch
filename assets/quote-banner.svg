@@ -18,6 +18,6 @@
   <rect x="0" y="82" width="240" height="2" fill="url(#qLine)">
     <animate attributeName="x" from="900" to="-240" dur="3.8s" repeatCount="indefinite"/>
   </rect>
-  <text x="450" y="38" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.5">"Engenharia de Precisão unida à Inteligência Artificial Aplicada"</text>
-  <text x="450" y="61" text-anchor="middle" fill="#00d4ff" font-family="'Courier New', Consolas, monospace" font-size="10.5" letter-spacing="1.6">// INDÚSTRIA 4.0  ·  GÊMEOS DIGITAIS 3D  ·  GAMES &amp; AUTOMAÇÃO</text>
+  <text x="450" y="38" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.3">Mecânica industrial na prática, com código e IA resolvendo problema real.</text>
+  <text x="450" y="61" text-anchor="middle" fill="#00d4ff" font-family="'Courier New', Consolas, monospace" font-size="10.5" letter-spacing="1.6">BRASÍLIA, DF  ·  SENAI-DF  ·  BRASAL</text>
 </svg>
