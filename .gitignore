@@ -1,3 +1,5 @@
 __pycache__/
-*.pyc
-
+*.py[cod]
+.DS_Store
+artifacts/
+assets/raw/_src_*
