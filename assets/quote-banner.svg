@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09101b"/>
+      <stop offset="50%" stop-color="#0e1a2e"/>
+      <stop offset="100%" stop-color="#09101b"/>
+    </linearGradient>
+    <linearGradient id="qLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00d4ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="82" rx="8" fill="url(#qBg)" stroke="#1e3a5f" stroke-width="1"/>
+  <rect x="0" y="0" width="240" height="2" fill="url(#qLine)">
+    <animate attributeName="x" from="-240" to="900" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="82" width="240" height="2" fill="url(#qLine)">
+    <animate attributeName="x" from="900" to="-240" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="450" y="38" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.5">"Engenharia de Precisão unida à Inteligência Artificial Aplicada"</text>
+  <text x="450" y="61" text-anchor="middle" fill="#00d4ff" font-family="'Courier New', Consolas, monospace" font-size="10.5" letter-spacing="1.6">// INDÚSTRIA 4.0  ·  GÊMEOS DIGITAIS 3D  ·  GAMES &amp; AUTOMAÇÃO</text>
+</svg>
